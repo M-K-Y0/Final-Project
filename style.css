@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Iceberg&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Redaction+70:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+
+body{ 
+	background-color: #ffffff;
+	font-family: "Chakra Petch", sans-serif;
+	margin: 0;
+}
+header{
+	text-align: center;
+}
+.logo{
+   margin: 0 auto;
+   display: block;
+}
+.snake{
+	padding-top: 30px;
+	border-radius: 50%;
+	display: block;
+	margin: 0 auto;
+}
+canvas{
+	border-radius: 15px;
+	display: block;
+	margin: 0 auto;
+	background-image: url(images/spacey.jpg);
+	background-size: cover;
+	box-shadow: 5px 5px 15px 5px #4C39FF;
+}
+.game-controls{
+	text-align: center;
+}
+.myButton{
+	font-family: "Audiowide", sans-serif;
+	background-color: #191970;
+	color: #F0F8FF;
+	padding: 5px;
+	border-radius: 4px;
+}
+/* Game button switching for mobile */
+.mobile {
+    display: none;
+}
+@media only screen and (max-width: 768px) {
+    .desktop {
+        display: none;
+    }
+    .mobile {
+        display: block;
+        touch-action: manipulation;
+    }
+}
+nav{
+	text-align: center;
+	background-color: limegreen;
+	background: linear-gradient(45deg, #406fdd 14%, #783fe9 50%, #1a0e71 100%);
+	border-top: 3px solid darkblue;
+	border-bottom: 3px solid darkblue;
+}
+nav ul{
+	list-style-type: none;
+	padding: 0;
+	margin: 8px 0;
+}
+nav li{
+	display: inline;
+	padding: 10px;
+}
+nav a{
+	text-decoration: none;
+	color: #FFFFF0;
+}
+nav a:link{
+	color: #FFFFF0;
+}
+nav a:visted{
+	color: #FFFFF0;
+}
+nav a:hover{
+	color: #7FFFD4;
+}
+nav a:active{
+	color: #00FFFF;
+}
+main{
+	max-width: 1000px;
+	margin: 20px auto;
+	padding: 10px;
+}
+header h1{
+	font-family: "Iceberg", sans-serif;
+	font-size: 60px;
+	color: #4682B4;
+}
+hr{
+	border: none;
+	height: 10px;
+	background-color: #000080;
+}
+h1, h2{
+	color: #4169E1;
+}
+h3{
+	color: #191970;
+}
+.home-hero{
+	background-image: url(images/space.jpg);
+	background-size: cover;
+}
+.home-hero h1{
+	font-family:  "Cinzel Decorative", serif;
+	color: #C0C0C0;
+	font-size: 60px;
+	text-shadow: 2px 2px 2px white;
+	text-align: center;
+	padding: 50px 0;
+	margin: 0;
+}
+.home-photo{
+	height: auto;
+	margin: 50px 0 10px 20px;
+}
+.water{
+	padding: 10px;
+	margin: 0 auto;
+}
+.home-footer{
+	background-image: url(images/spacer.jpg);
+	background-size: cover;
+}
+.col-md-6{
+	padding: 8px;
+}
+.col-md-6 img{
+	border-radius: 15px;
+	box-shadow: 14px 20px 20px 0px rgba(42,138,162,0.25);
+}
+footer{
+	text-align: center;
+	margin: 0 auto;
+	max-width: 1200px;
+	padding: 10px;
+	border: darkblue 5px solid;
+	text-align: center;
+	background-color: #FFDAB9;
+	border-radius: 10px;
+	color: #FFF0F5;
+}
+.footer1000{
+	max-width: 1000px;
+	margin: 0 auto;
+}
+i.fa{
+	font-size: 3em;
+	color: #6A5ACD;
+}
+i.fa:hover{
+	color: #ADD8E6;
+}
+.copyright{
+	color: #6A5ACD;
+}
+/*Website Links except the nav */
+
+a:link{
+	color: #4682B4;
+}
+a:visted{
+	color: #4682B4;
+}
+a:hover{
+	color: #F5FFFA;
+}
+a:active{
+	color: #F0F8FF;
+}
+/* CSS for the JavaScript photo gallery */
+.gallery .preview{
+    width: 100%;
+    height: auto;
+}
+
+.gallery .gallery-thumbnails {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.gallery .gallery-thumbnails img {
+    width: 100px;
+    height: 75px;
+    margin: 3px 10px 10px 0;
+}
+
+.gallery .gallery-thumbnails img:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.gallery .preview img#preview {
+    padding: 1px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto !important;
+    display: block !important;
+}
+/*CSS without a media query--applies to all sizes unless overridden*/
+h1{
+		font-size: 4em;
+ }
+/* CSS Adjustments for Tablets */
+@media only screen and (max-width: 1024px) {
+	h1{
+		font-size: 1.8em;
+}
+}
+/* CSS Adjustments for Smartphones */
+@media only screen and (max-width: 768px) {
+	h1{
+		font-size: 1.5em;
+	}
+}

@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Play:wght@400;700&display=swap');
+
+body{
+	background-color:FFFFFF;
+	font-family: "Open Sans", sans-serif;
+	margin: 0;
+}
+
+h1,h2,h3{
+	font-family: "Play", sans-serif;
+	color: #336699;
+}
+h1{
+	font-size: 3.5em;
+	margin: 0;
+}
+h2{
+	border-bottom: 2px solid #1C2995;
+	display: flex;
+	padding: 5px;
+	font-size: 2em;
+	font-weight: 100;
+}
+h3{
+	font-size: 1.7em;
+}
+header{
+	background-color: #00195C;
+	color: #FFFFFF;
+	text-align: center;
+	padding: 20px;
+	background: linear-gradient(135deg, #0c0a24 0%, #363474 50%, #4c179b 100%);
+}
+header h1{
+	line-height: 200%;
+	margin: 0;
+	color: #FFFFFF;
+}
+nav{
+	font-weight: bold;
+	background-color: #EEEEEE;
+	text-align: center;
+	line-height: 200%;
+	border-top: 3px solid black;
+	border-bottom: 3px solid black;
+	background: linear-gradient(183deg, #250dd3 0%, #a4f4e1 100%);
+}
+nav ul{
+	list-style-type: none;
+	padding: 0;
+	margin: 0px 0;
+}
+nav li{
+	display: inline;
+	padding: 10px;
+}
+nav a{
+	text-decoration: none;
+}
+nav a:link{
+	color: purple;
+}
+nav a:visted{
+	color: purple;
+}
+nav a:hover{
+	color: limegreen;
+}
+nav a:active{
+	color: #33ffff;
+}
+main{
+	max-width: 1000px;
+	margin: 30px auto;
+	padding: 10px;
+}
+footer{
+	max-width: 1000px;
+	margin: 30px auto;
+	padding: 10px;
+	font-style: italic;
+	text-align: center;
+}
+.logo{
+	max-width: 100%;
+	height: auto;
+	padding-top: 15px;
+}
+.logo:hover{
+	opacity: 0.8;
+}
+/*This is the CSS for the hero image */
+.home-hero{
+	background-image: url(images/hero-image.jpg);
+	height: 300px;
+	background-size: cover;
+	background-position: top center;
+}
+.home-hero h1{
+	color: white;
+	text-shadow: 2px 2px 2px black;
+	text-align: center;
+	padding-top: 115px;
+	font-size: 3em;
+	font-weight: normal;
+	margin: 0;
+}
+.float-right{
+	float: right;
+	max-width: 40%;
+	height: auto;
+	box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+	border: 5px solid white;
+	border-radius: 10px;
+	margin: 5px;
+}
+.float-left{
+	float: left;
+	max-width: 40%;
+	height: auto;
+	box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+	border: 5px solid white;
+	border-radius: 10px;
+	margin: 30px 30px 30px 0;
+}
+.text-box{
+	float: right;
+	max-width: 40%;
+	margin: 10px 10px 20px;
+	background-color: #000066;
+	border-radius: 5px;
+	padding: 15px;
+	font-style: italic;
+	color: white;
+}
+.text-box h2{
+	color: white;
+	font-size: 1.5em;
+}
+a.button-design{
+	color: white;
+	border-radius: 3px;
+	text-decoration: none;
+	padding: 8px 25px;
+	font-weight: bold;
+}
+a.button-design:link{
+	background-color: #ff9980;
+}
+a.button-design:hover{
+	background-color: limegreen;
+}
+a.button-pop{
+	color: white;
+	border-radius: 3px;
+	text-decoration: none;
+	padding: 8px 25px;
+	font-weight: bold;
+}
+a.button-pop:link{
+	background-color: #800000;
+}
+a.button-pop:hover{
+	background-color: limegreen;
+}
+@media only screen and (max-width: 1024px){
+/*The CSS will work ONLY IF the screen size is less than 1024px (tablets and smartphones) */
+	h1{
+		font-size: 2.5em;
+	}
+	h2{
+		font-size: 1.5em;
+	}
+	h3{
+		font-size: 1.3em;
+	}
+	main,
+	footer{
+		width: 90%;
+	}
+
+}
+@media only screen and (max-width: 768px){
+/*The CSS will work ONLY IF the screen size is less than 768px (smartphones only) */
+	h1{
+		font-size: 2em;
+	}
+	.home-hero{
+		height: 125px;
+	}
+	.home-hero h1{
+		height: 125px;
+		font-size: 1.5em;
+		padding-top: 45px;
+	}
+	.float-right,
+	.float-left{
+		display: none;
+	}
+	.text-box{
+		float:none;
+		max-width: 100%;
+		display: block;
+	}
+	nav ul{
+		padding: 0em;
+		margin: 0em;
+	}
+	nav li{
+		display: block;
+		padding-top: .5em;
+		padding-bottom: .5em;
+		padding-left: 1em;
+		padding-right: 1em;
+		border-bottom: 1px solid grey;
+	}
+}
